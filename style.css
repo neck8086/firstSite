@@ -1,0 +1,13 @@
+body {
+    background-color: #FFFFE0; /* 整頁背景粉黃色 */
+}
+h1 {
+    color: red;
+    font-size: 36pt; /* 標題紅色 36點字 */
+    text-align: center;
+}
+p {
+    color: brown;
+    font-size: 24pt; /* 內容棕色 24點字 */
+    text-align: center;
+}
